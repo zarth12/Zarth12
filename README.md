@@ -31,10 +31,10 @@ Gosto de transformar processos manuais do meu trabalho em ferramentas digitais �
 | Projeto | Descrição | Tech |
 |---------|-----------|------|
 | [Pro-Producao](https://github.com/zarth12/dashboard-pro-producao) | Dashboard interativo de indicadores de produção industrial | Python, Streamlit, Plotly |
-| API de Cadastro de Imóveis | API REST para gestão de imóveis com CRUD completo | Python, FastAPI, SQLite |
-| Raspador + Planilha | Automação que gera relatórios Excel a partir de dados públicos | Python, BeautifulSoup, openpyxl |
-| Checklist EPI | Ferramenta web para controle de entrega de EPIs | HTML, CSS, JavaScript |
-| Assistente IA | Assistente especializado em segurança do trabalho | Python, Gemini API |
+| [API de Cadastro de Imóveis](https://github.com/zarth12/api-cadastro-imoveis) | API REST para gestão de imóveis com CRUD completo | Python, FastAPI, SQLite |
+| [Raspador + Planilha](https://github.com/zarth12/raspador-planilha) | Automação que busca feriados via API e gera relatório Excel | Python, Pandas, openpyxl |
+| [Checklist EPI](https://github.com/zarth12/checklist-epi) | Ferramenta web para controle de entrega de EPIs e manutenção | HTML, CSS, JavaScript |
+| [Assistente IA](https://github.com/zarth12/assistente-ia-epi) | Assistente especializado em segurança do trabalho | Python, Google Gemini |
 
 ## Estatísticas
 
