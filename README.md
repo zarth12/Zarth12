@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou o Bruno 👋
+# Olá, eu sou o Bruno Zarth
 
 ### Estudante de Técnico em Informática | Desenvolvedor Python
 
